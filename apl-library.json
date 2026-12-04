@@ -1,0 +1,20 @@
+{
+  "name": "aiosonic",
+  "package": "aiosonic",
+  "version": "1.0.0",
+  "title": "مكتبة aiosonic — مكتبة aiosonic للغة APL للغة APL",
+  "description": "مكتبة aiosonic للغة APL. كلمات عربية للغة APL تلف حزمة aiosonic.",
+  "entry": "aiosonic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiosonic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiosonic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiosonic"
+}
